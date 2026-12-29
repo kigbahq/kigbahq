@@ -1,16 +1,20 @@
-## Hi there 👋
+# Olayinka Oladotun
 
-<!--
-**Xpreshion/Xpreshion** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+WordPress & SEO specialist, AI video/UGC creator and photographer based in Liverpool, UK. Founder of **KIGBA**.
 
-Here are some ideas to get you started:
+## What I do
+- **WordPress / SEO** — 4+ years building and optimising WordPress sites (Elementor, WooCommerce, Yoast, RankMath, Core Web Vitals, Search Console, GA4). Sites include salon.kigba.com, nuellakitchen.com, ollyymag.com.
+- **AI video / UGC** — dialogue-led AI commercials with Higgsfield, Kling, Seedance, ElevenLabs and CapCut. ADÉ hair-serum commercial: 1,217 views and 34s average watch time in its first day.
+- **Photography / video** — freelance since 2019, Sony A7III.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Experience
+- Founder, KIGBA (2024–present)
+- Web Designer & SEO Specialist, GH Solutions Network (2022–2024)
+- Web Designer, Shokenny Solutions (2021–2022)
+- Freelance Photographer & Video Editor (2019–present)
+- BSc Sociology, University of Ilorin
+
+## Links
+- Portfolio: https://kigba.com
+- Instagram: @kigba.hq · @oladotunhq
+- Email: hello@kigba.com
