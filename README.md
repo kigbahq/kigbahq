@@ -15,7 +15,7 @@ AI video/UGC creator, WordPress & SEO specialist and photographer based in Liver
 - BSc Sociology, University of Ilorin
 
 ## Links
-- Portfolio: https://kigba.com
+- Portfolio — The Vault (13 selected works): https://kigba.com/vault/
 - Instagram: @kigba.hq · @oladotunhq
 - TikTok: @oladotunhq
 - Email: hello@kigba.com
